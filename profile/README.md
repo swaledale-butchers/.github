@@ -15,8 +15,8 @@
                                   %%    #%%,    %                               
                                   %%#          %%                               
                                   .%%%%%%%%%%%#                                
-                                     (%%%%%%)     
-                 Swaledale Butchers™ EST 2012 Skipton, North Yorkshire                  
+                                      (%%%%%%     
+                 Swaledale Butchers™ EST 2012 Skipton, North Yorkshire
 </pre>
 </div>
 
